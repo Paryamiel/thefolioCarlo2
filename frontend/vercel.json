@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/:match*", "destination": "https://thefolicocarlo.onrender.com/api/:match*" },
-    { "source": "/uploads/:match*", "destination": "https://thefolicocarlo.onrender.com/uploads/:match*" }
+    { "source": "/api/:match*", "destination": "https://thefoliocarlo2.onrender.com/api/:match*" },
+    { "source": "/uploads/:match*", "destination": "https://thefoliocarlo2.onrender.com/uploads/:match*" }
   ]
 }
